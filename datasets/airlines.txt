@@ -1,0 +1,27 @@
+AIR_CARRIER_IATA_CODE,AIR_CARRIER_NAME
+ZW,Air Wisconsin
+AS,Alaska Airlines
+G4,Allegiant Air LLC
+AA,American Airlines
+C5,Champlain Air
+CP,Compass Airlines
+DL,Delta Air Lines Inc.
+EM,Empire Airline
+9E,Endeavor Air
+MQ,Envoy Air
+EV,ExpressJet Airlines
+F9,Frontier Airlines Inc.
+G7,GoJet Airlines
+HA,Hawaiian Airlines Inc.
+QX,Horizon Air
+B6,Jetblue Airways Corporation
+OH,Jetstream Intl
+YV,Mesa Airlines Inc.
+KS,Penair
+PT,Piedmont Airlines
+YX,Republic Airlines
+OO,Skywest Airlines
+WN,Southwest Airlines
+NK,Spirit Airlines Inc.
+AX,Trans State
+UA,United Airlines Inc.

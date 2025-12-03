@@ -1,0 +1,362 @@
+AIRPORT_IATA_CODE,AIRPORT,CITY,STATE,STATE_FULL_NAME,LATITUDE,LONGITUDE,COUNTRY
+ABE,Lehigh Valley International Airport,Allentown,PA,Pennsylvania,40.65236,-75.4404,USA
+ABI,Abilene Regional Airport,Abilene,TX,Texas,32.41132,-99.6819,USA
+ABQ,Albuquerque International Sunport,Albuquerque,NM,New Mexico,35.04022,-106.60919,USA
+ABR,Aberdeen Regional Airport,Aberdeen,SD,South Dakota,45.44906,-98.42183,USA
+ABY,Southwest Georgia Regional Airport,Albany,GA,Georgia,31.53552,-84.19447,USA
+ACK,Nantucket Memorial Airport,Nantucket,MA,Massachusetts,41.25305,-70.06018,USA
+ACT,Waco Regional Airport,Waco,TX,Texas,31.61129,-97.23052,USA
+ACV,Arcata Airport,Arcata/Eureka,CA,California,40.97812,-124.10862,USA
+ACY,Atlantic City International Airport,Atlantic City,NJ,New Jersey,39.45758,-74.57717,USA
+ADK,Adak Airport,Adak,AK,Alaska,51.87796,-176.64603,USA
+ADQ,Kodiak Airport,Kodiak,AK,Alaska,57.74997,-152.49386,USA
+AEX,Alexandria International Airport,Alexandria,LA,Louisiana,31.32737,-92.54856,USA
+AGS,Augusta Regional Airport (Bush Field),Augusta,GA,Georgia,33.36996,-81.9645,USA
+AKN,King Salmon Airport,King Salmon,AK,Alaska,58.6768,-156.64922,USA
+ALB,Albany International Airport,Albany,NY,New York,42.74812,-73.80298,USA
+ALO,Waterloo Regional Airport,Waterloo,IA,Iowa,42.55708,-92.40034,USA
+AMA,Rick Husband Amarillo International Airport,Amarillo,TX,Texas,35.21937,-101.70593,USA
+ANC,Ted Stevens Anchorage International Airport,Anchorage,AK,Alaska,61.17432,-149.99619,USA
+APN,Alpena County Regional Airport,Alpena,MI,Michigan,45.07807,-83.56029,USA
+ASE,Aspen-Pitkin County Airport,Aspen,CO,Colorado,39.22316,-106.86885,USA
+ATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,GA,Georgia,33.64044,-84.42694,USA
+ATW,Appleton International Airport,Appleton,WI,Wisconsin,44.25741,-88.51948,USA
+AUS,Austin-Bergstrom International Airport,Austin,TX,Texas,30.19453,-97.66987,USA
+AVL,Asheville Regional Airport,Asheville,NC,North Carolina,35.43619,-82.54181,USA
+AVP,Wilkes-Barre/Scranton International Airport,Wilkes-Barre/Scranton,PA,Pennsylvania,41.33815,-75.72427,USA
+AZO,Kalamazoo/Battle Creek International Airport,Kalamazoo,MI,Michigan,42.23488,-85.55206,USA
+BDL,Bradley International Airport,Windsor Locks,CT,Connecticut,41.93887,-72.68323,USA
+BET,Bethel Airport,Bethel,AK,Alaska,60.77978,-161.838,USA
+BFL,Meadows Field,Bakersfield,CA,California,35.4336,-119.05677,USA
+BGM,Greater Binghamton Airport,Binghamton,NY,New York,42.20848,-75.97961,USA
+BGR,Bangor International Airport,Bangor,ME,Maine,44.80744,-68.82814,USA
+BHM,Birmingham-Shuttlesworth International Airport,Birmingham,AL,Alabama,33.56294,-86.75355,USA
+BIL,Billings Logan International Airport,Billings,MT,Montana,45.80766,-108.54286,USA
+BIS,Bismarck Municipal Airport,Bismarck,ND,North Dakota,46.77411,-100.74672,USA
+BJI,Bemidji Regional Airport,Bemidji,MN,Minnesota,47.50942,-94.93372,USA
+BLI,Bellingham International Airport,Bellingham,WA,Washington,48.79275,-122.53753,USA
+BMI,Central Illinois Regional Airport at Bloomington-Normal,Bloomington,IL,Illinois,40.47799,-88.91595,USA
+BNA,Nashville International Airport,Nashville,TN,Tennessee,36.12448,-86.67818,USA
+BOI,Boise Airport (Boise Air Terminal),Boise,ID,Idaho,43.56444,-116.22278,USA
+BOS,Gen. Edward Lawrence Logan International Airport,Boston,MA,Massachusetts,42.36435,-71.00518,USA
+BPT,Jack Brooks Regional Airport (Southeast Texas Regional),Beaumont/Port Arthur,TX,Texas,29.95083,-94.02069,USA
+BQK,Brunswick Golden Isles Airport,Brunswick,GA,Georgia,31.25903,-81.46631,USA
+BQN,Rafael Hernández Airport,Aguadilla,PR,Puerto Rico,18.49486,-67.12944,Puerto Rico
+BRD,Brainerd Lakes Regional Airport,Brainerd,MN,Minnesota,46.39786,-94.13723,USA
+BRO,Brownsville/South Padre Island International Airport,Brownsville,TX,Texas,25.90683,-97.42586,USA
+BRW,Wiley Post-Will Rogers Memorial Airport,Barrow,AK,Alaska,71.28545,-156.766,USA
+BTM,Bert Mooney Airport,Butte,MT,Montana,45.9548,-112.49746,USA
+BTR,Baton Rouge Metropolitan Airport,Baton Rouge,LA,Louisiana,30.53316,-91.14963,USA
+BTV,Burlington International Airport,Burlington,VT,Vermont,44.473,-73.15031,USA
+BUF,Buffalo Niagara International Airport,Buffalo,NY,New York,42.94052,-78.73217,USA
+BUR,Bob Hope Airport (Hollywood Burbank Airport),Burbank,CA,California,34.20062,-118.3585,USA
+BWI,Baltimore-Washington International Airport,Baltimore,MD,Maryland,39.1754,-76.6682,USA
+BZN,Bozeman Yellowstone International Airport (Gallatin Field Airport),Bozeman,MT,Montana,45.7769,-111.15301,USA
+CAE,Columbia Metropolitan Airport,Columbia,SC,South Carolina,33.93884,-81.11954,USA
+CAK,Akron-Canton Regional Airport,Akron,OH,Ohio,40.91631,-81.44247,USA
+CDC,Cedar City Regional Airport,Cedar City,UT,Utah,37.70097,-113.09858,USA
+CDV,Merle K. (Mudhole) Smith Airport,Cordova,AK,Alaska,60.49183,-145.47765,USA
+CEC,Del Norte County Airport (Jack McNamara Field),Crescent City,CA,California,41.78016,-124.23653,USA
+CHA,Chattanooga Metropolitan Airport (Lovell Field),Chattanooga,TN,Tennessee,35.03527,-85.20379,USA
+CHO,Charlottesville-Albemarle Airport,Charlottesville,VA,Virginia,38.13864,-78.45286,USA
+CHS,Charleston International Airport/Charleston AFB,Charleston,SC,South Carolina,32.89865,-80.04051,USA
+CID,The Eastern Iowa Airport,Cedar Rapids,IA,Iowa,41.88459,-91.71087,USA
+CIU,Chippewa County International Airport,Sault Ste. Marie,MI,Michigan,46.25075,-84.47239,USA
+CLD,McClellan-Palomar Airport,San Diego,CA,California,33.12723,-117.27873,USA
+CLE,Cleveland Hopkins International Airport,Cleveland,OH,Ohio,41.41089,-81.8494,USA
+CLL,Easterwood Airport,College Station,TX,Texas,30.58859,-96.36382,USA
+CLT,Charlotte Douglas International Airport,Charlotte,NC,North Carolina,35.21401,-80.94313,USA
+CMH,Port Columbus International Airport,Columbus,OH,Ohio,39.99799,-82.89188,USA
+CMI,University of Illinois - Willard Airport,Champaign/Urbana,IL,Illinois,40.03925,-88.27806,USA
+CMX,Houghton County Memorial Airport,Hancock,MI,Michigan,47.16842,-88.48906,USA
+CNY,Canyonlands Field,Moab,UT,Utah,38.75496,-109.75484,USA
+COD,Yellowstone Regional Airport,Cody,WY,Wyoming,44.52019,-109.0238,USA
+COS,City of Colorado Springs Municipal Airport,Colorado Springs,CO,Colorado,38.80581,-104.70025,USA
+COU,Columbia Regional Airport,Columbia,MO,Missouri,38.81809,-92.21963,USA
+CPR,Natrona County International Airport,Casper,WY,Wyoming,42.90836,-106.46447,USA
+CRP,Corpus Christi International Airport,Corpus Christi,TX,Texas,27.77036,-97.50122,USA
+CRW,Yeager Airport,Charleston,WV,West Virginia,38.37315,-81.59319,USA
+CSG,Columbus Metropolitan Airport,Columbus,GA,Georgia,32.51633,-84.93886,USA
+CVG,Cincinnati/Northern Kentucky International Airport,Covington,KY,Kentucky,39.04614,-84.66217,USA
+CWA,Central Wisconsin Airport,Mosinee,WI,Wisconsin,44.77762,-89.66678,USA
+DAB,Daytona Beach International Airport,Daytona Beach,FL,Florida,29.17992,-81.05806,USA
+DAL,Dallas Love Field,Dallas,TX,Texas,32.84711,-96.85177,USA
+DAY,James M. Cox Dayton International Airport,Dayton,OH,Ohio,39.90238,-84.21938,USA
+DBQ,Dubuque Regional Airport,Dubuque,IA,Iowa,42.40296,-90.70917,USA
+DCA,Ronald Reagan Washington National Airport,Arlington,VA,Virginia,38.85208,-77.03772,USA
+DEN,Denver International Airport,Denver,CO,Colorado,39.85841,-104.667,USA
+DFW,Dallas/Fort Worth International Airport,Dallas-Fort Worth,TX,Texas,32.89595,-97.0372,USA
+DHN,Dothan Regional Airport,Dothan,AL,Alabama,31.32134,-85.44963,USA
+DIK,Dickinson Theodore Roosevelt Regional Airport,Dickinson,ND,North Dakota,46.79739,-102.80195,USA
+DLG,Dillingham Airport,Dillingham,AK,Alaska,59.04541,-158.50334,USA
+DLH,Duluth International Airport,Duluth,MN,Minnesota,46.84209,-92.19365,USA
+DRO,Durango-La Plata County Airport,Durango,CO,Colorado,37.15152,-107.75377,USA
+DSM,Des Moines International Airport,Des Moines,IA,Iowa,41.53493,-93.66068,USA
+DTW,Detroit Metropolitan Airport,Detroit,MI,Michigan,42.21206,-83.34884,USA
+DVL,Devils Lake Regional Airport,Devils Lake,ND,North Dakota,48.11425,-98.90878,USA
+EAU,Chippewa Valley Regional Airport,Eau Claire,WI,Wisconsin,44.86526,-91.48507,USA
+ECP,Northwest Florida Beaches International Airport,Panama City,FL,Florida,30.357106,-85.795414,USA
+EGE,Eagle County Regional Airport,Eagle,CO,Colorado,39.64257,-106.9177,USA
+EKO,Elko Regional Airport,Elko,NV,Nevada,40.82493,-115.7917,USA
+ELM,Elmira/Corning Regional Airport,Elmira,NY,New York,42.15991,-76.89144,USA
+ELP,El Paso International Airport,El Paso,TX,Texas,31.80667,-106.37781,USA
+ERI,Erie International Airport,Erie,PA,Pennsylvania,42.08202,-80.17622,USA
+ESC,Delta County Airport,Escanaba,MI,Michigan,45.72267,-87.09373,USA
+EUG,Eugene Airport (Mahlon Sweet Field),Eugene,OR,Oregon,44.12326,-123.21869,USA
+EVV,Evansville Regional Airport,Evansville,IN,Indiana,38.03799,-87.53063,USA
+EWN,Coastal Carolina Regional Airport (Craven County Regional),New Bern,NC,North Carolina,35.07297,-77.04294,USA
+EWR,Newark Liberty International Airport,Newark,NJ,New Jersey,40.6925,-74.16866,USA
+EYW,Key West International Airport,Key West,FL,Florida,24.55611,-81.75956,USA
+FAI,Fairbanks International Airport,Fairbanks,AK,Alaska,64.81368,-147.85967,USA
+FAR,Hector International Airport,Fargo,ND,North Dakota,46.91935,-96.81499,USA
+FAT,Fresno Yosemite International Airport,Fresno,CA,California,36.77619,-119.71814,USA
+FAY,Fayetteville Regional Airport,Fayetteville,NC,North Carolina,34.99147,-78.88,USA
+FCA,Glacier Park International Airport,Kalispell,MT,Montana,48.3114,-114.25507,USA
+FLG,Flagstaff Pulliam Airport,Flagstaff,AZ,Arizona,35.13845,-111.67122,USA
+FLL,Fort Lauderdale-Hollywood International Airport,Ft. Lauderdale,FL,Florida,26.07258,-80.15275,USA
+FNT,Bishop International Airport,Flint,MI,Michigan,42.9655,-83.74346,USA
+FSD,Sioux Falls Regional Airport,Sioux Falls,SD,South Dakota,43.58135,-96.7417,USA
+FSM,Fort Smith Regional Airport,Fort Smith,AR,Arkansas,35.33659,-94.36744,USA
+FWA,Fort Wayne International Airport,Fort Wayne,IN,Indiana,40.97847,-85.19515,USA
+GCC,Gillette-Campbell County Airport,Gillette,WY,Wyoming,44.3489,-105.53936,USA
+GCK,Garden City Regional Airport,Garden City,KS,Kansas,37.92752,-100.72441,USA
+GEG,Spokane International Airport,Spokane,WA,Washington,47.61986,-117.53384,USA
+GFK,Grand Forks International Airport,Grand Forks,ND,North Dakota,47.94926,-97.17611,USA
+GGG,East Texas Regional Airport,Longview,TX,Texas,32.38486,-94.71171,USA
+GJT,Grand Junction Regional Airport (Walker Field),Grand Junction,CO,Colorado,39.12241,-108.52673,USA
+GNV,Gainesville Regional Airport,Gainesville,FL,Florida,29.69006,-82.27178,USA
+GPT,Gulfport-Biloxi International Airport,Gulfport-Biloxi,MS,Mississippi,30.40728,-89.07009,USA
+GRB,Green Bay-Austin Straubel International Airport,Green Bay,WI,Wisconsin,44.48507,-88.12959,USA
+GRI,Central Nebraska Regional Airport,Grand Island,NE,Nebraska,40.96747,-98.30861,USA
+GRK,Killeen-Fort Hood Regional Airport,Killeen,TX,Texas,31.0649,-97.8278,USA
+GRR,Gerald R. Ford International Airport,Grand Rapids,MI,Michigan,42.88082,-85.52277,USA
+GSO,Piedmont Triad International Airport,Greensboro,NC,North Carolina,36.09775,-79.9373,USA
+GSP,Greenville-Spartanburg International Airport,Greer,SC,South Carolina,34.89567,-82.21886,USA
+GST,Gustavus Airport,Gustavus,AK,Alaska,58.42438,-135.70738,USA
+GTF,Great Falls International Airport,Great Falls,MT,Montana,47.482,-111.37069,USA
+GTR,Golden Triangle Regional Airport,Columbus-Starkville-West Point,MS,Mississippi,33.45033,-88.59137,USA
+GUC,Gunnison-Crested Butte Regional Airport,Gunnison,CO,Colorado,38.53396,-106.93318,USA
+GUM,Guam International Airport,Agana,GU,Guam,13.48345,-144.79598,Guam
+HDN,Yampa Valley Airport (Yampa Valley Regional),Hayden,CO,Colorado,40.48118,-107.21766,USA
+HIB,Range Regional Airport (Chisholm-Hibbing Airport),Hibbing,MN,Minnesota,47.3866,-92.83899,USA
+HLN,Helena Regional Airport,Helena,MT,Montana,46.60682,-111.98275,USA
+HNL,Honolulu International Airport,Honolulu,HI,Hawaii,21.31869,-157.92241,USA
+HOB,Lea County Regional Airport,Hobbs,NM,New Mexico,32.68753,-103.21703,USA
+HOU,William P. Hobby Airport,Houston,TX,Texas,29.64542,-95.27889,USA
+HPN,Westchester County Airport,White Plains,NY,New York,41.06696,-73.70757,USA
+HRL,Valley International Airport,Harlingen,TX,Texas,26.22851,-97.65439,USA
+HSV,Huntsville International Airport,Huntsville,AL,Alabama,34.64045,-86.77311,USA
+HYA,Barnstable Municipal Airport,Hyannis,MA,Massachusetts,41.66934,-70.28036,USA
+HYS,Hays Regional Airport,Hays,KS,Kansas,38.84494,-99.27403,USA
+IAD,Washington Dulles International Airport,Chantilly,VA,Virginia,38.94453,-77.45581,USA
+IAG,Niagara Falls International Airport,Niagara Falls,NY,New York,43.10726,-78.94538,USA
+IAH,George Bush Intercontinental Airport,Houston,TX,Texas,29.98047,-95.33972,USA
+ICT,Wichita Dwight D. Eisenhower National Airport (Wichita Mid-Continent Airport),Wichita,KS,Kansas,37.64996,-97.43305,USA
+IDA,Idaho Falls Regional Airport,Idaho Falls,ID,Idaho,43.51456,-112.07017,USA
+ILG,Wilmington Airport,Wilmington,DE,Delaware,39.67872,-75.60653,USA
+ILM,Wilmington International Airport,Wilmington,NC,North Carolina,34.27061,-77.90256,USA
+IMT,Ford Airport,Iron Mountain/Kingsford,MI,Michigan,45.81835,-88.11454,USA
+IND,Indianapolis International Airport,Indianapolis,IN,Indiana,39.71733,-86.29438,USA
+INL,Falls International Airport,International Falls,MN,Minnesota,48.56619,-93.40307,USA
+ISN,Sloulin Field International Airport,Williston,ND,North Dakota,48.17794,-103.64235,USA
+ISP,Long Island MacArthur Airport,Islip,NY,New York,40.79524,-73.10021,USA
+ITH,Ithaca Tompkins Regional Airport,Ithaca,NY,New York,42.49103,-76.45844,USA
+ITO,Hilo International Airport,Hilo,HI,Hawaii,19.72026,-155.04847,USA
+JAC,Jackson Hole Airport,Jackson,WY,Wyoming,43.60732,-110.73774,USA
+JAN,Jackson-Evers International Airport,Jackson,MS,Mississippi,32.31117,-90.07589,USA
+JAX,Jacksonville International Airport,Jacksonville,FL,Florida,30.49406,-81.68786,USA
+JFK,John F. Kennedy International Airport (New York International Airport),New York,NY,New York,40.63975,-73.77893,USA
+JLN,Joplin Regional Airport,Joplin,MO,Missouri,37.15181,-94.49827,USA
+JMS,Jamestown Regional Airport,Jamestown,ND,North Dakota,46.92972,-98.6782,USA
+JNU,Juneau International Airport,Juneau,AK,Alaska,58.35496,-134.57628,USA
+PAE,Paine Field (Snohomish County Airport),Everett,WA,Washington,47.90629959,-122.2819977,USA
+KOA,Kona International Airport at Keahole,Kailua/Kona,HI,Hawaii,19.73877,-156.04563,USA
+STS,Charles M. Schulz-Sonoma County Airport,Santa Rosa,CA,California,38.50899887,-122.8130035,USA
+KTN,Ketchikan International Airport,Ketchikan,AK,Alaska,55.35557,-131.71374,USA
+LAN,Capital Region International Airport ( Lansing Capital City),Lansing,MI,Michigan,42.7787,-84.58736,USA
+LAR,Laramie Regional Airport,Laramie,WY,Wyoming,41.31205,-105.67499,USA
+LAS,McCarran International Airport,Las Vegas,NV,Nevada,36.08036,-115.15233,USA
+LAW,Lawton-Fort Sill Regional Airport,Lawton,OK,Oklahoma,34.56771,-98.41664,USA
+LAX,Los Angeles International Airport,Los Angeles,CA,California,33.94254,-118.40807,USA
+LBB,Lubbock Preston Smith International Airport,Lubbock,TX,Texas,33.66364,-101.82278,USA
+LBE,Arnold Palmer Regional Airport,Latrobe,PA,Pennsylvania,40.27594,-79.4048,USA
+LCH,Lake Charles Regional Airport,Lake Charles,LA,Louisiana,30.1261,-93.2234,USA
+LEX,Blue Grass Airport,Lexington,KY,Kentucky,38.03697,-84.60539,USA
+LFT,Lafayette Regional Airport,Lafayette,LA,Louisiana,30.20528,-91.98766,USA
+LGA,LaGuardia Airport (Marine Air Terminal),New York,NY,New York,40.77724,-73.87261,USA
+LGB,Long Beach Airport (Daugherty Field),Long Beach,CA,California,33.81772,-118.15161,USA
+LIH,Lihue Airport,Lihue,HI,Hawaii,21.97598,-159.33896,USA
+LIT,Bill and Hillary Clinton National Airport (Adams Field),Little Rock,AR,Arkansas,34.7294,-92.22425,USA
+LNK,Lincoln Airport (Lincoln Municipal),Lincoln,NE,Nebraska,40.85097,-96.75925,USA
+LRD,Laredo International Airport,Laredo,TX,Texas,27.54374,-99.46154,USA
+LSE,La Crosse Regional Airport,La Crosse,WI,Wisconsin,43.87938,-91.25654,USA
+LWS,Lewiston-Nez Perce County Airport,Lewiston,ID,Idaho,46.3745,-117.01539,USA
+MAF,Midland International Airport,Midland,TX,Texas,31.94253,-102.20191,USA
+MBS,MBS International Airport,Saginaw,MI,Michigan,43.53291,-84.07965,USA
+MCI,Kansas City International Airport,Kansas City,MO,Missouri,39.29761,-94.71391,USA
+MCO,Orlando International Airport,Orlando,FL,Florida,28.42889,-81.31603,USA
+MDT,Harrisburg International Airport,Harrisburg,PA,Pennsylvania,40.1935,-76.7634,USA
+MDW,Chicago Midway International Airport,Chicago,IL,Illinois,41.78598,-87.75242,USA
+MEI,Meridian Regional Airport,Meridian,MS,Mississippi,32.33313,-88.75121,USA
+PIE,St. Pete-Clearwater International Airport,St. Petersburg,FL,Florida,27.91020012,-82.68740082,USA
+MEM,Memphis International Airport,Memphis,TN,Tennessee,35.04242,-89.97667,USA
+MFE,McAllen-Miller International Airport (McAllen Miller International),McAllen,TX,Texas,26.17583,-98.23861,USA
+MFR,Rogue Valley International Airport,Medford,OR,Oregon,42.37423,-122.8735,USA
+MGM,Montgomery Regional Airport,Montgomery,AL,Alabama,32.30064,-86.39398,USA
+MHK,Manhattan Regional Airport,Manhattan,KS,Kansas,39.14097,-96.67083,USA
+HGR,Hagerstown Regional Airport (Richard A. Henson Field),Hagerstown,MD,Maryland,39.707901,-77.72949982,USA
+MHT,Manchester-Boston Regional Airport,Manchester,NH,New Hampshire,42.93452,-71.43706,USA
+SFB,Orlando Sanford International Airport,Sanford,FL,Florida,28.77759933,-81.23750305,USA
+MIA,Miami International Airport,Miami,FL,Florida,25.79325,-80.29056,USA
+PSM,Portsmouth International Airport at Pease,Portsmouth,NH,New Hampshire,43.07789993,-70.82330322,USA
+MKE,General Mitchell International Airport,Milwaukee,WI,Wisconsin,42.94722,-87.89658,USA
+MKG,Muskegon County Airport,Muskegon,MI,Michigan,43.16949,-86.23822,USA
+MLB,Melbourne International Airport,Melbourne,FL,Florida,28.10275,-80.64581,USA
+MLI,Quad City International Airport,Moline,IL,Illinois,41.44853,-90.50754,USA
+BLV,Scott AFB/Midamerica Airport,Belleville,IL,Illinois,38.5452,-89.835197,USA
+RFD,Chicago Rockford International Airport,Rockford,IL,Illinois,42.19540024,-89.09719849,USA
+CKB,North Central West Virginia Airport,Clarksburg,WV,West Virginia,39.29660034,-80.22810364,USA
+MLU,Monroe Regional Airport,Monroe,LA,Louisiana,32.51087,-92.03769,USA
+MMH,Mammoth Yosemite Airport,Mammoth Lakes,CA,California,37.62405,-118.83777,USA
+MOB,Mobile Regional Airport,Mobile,AL,Alabama,30.69142,-88.24283,USA
+MOT,Minot International Airport,Minot,ND,North Dakota,48.25938,-101.28033,USA
+MQT,Sawyer International Airport,Marquette,MI,Michigan,46.35364,-87.39536,USA
+HTS,Tri-State Airport (Milton J. Ferguson Field),Huntington,WV,West Virginia,38.36669922,-82.55799866,USA
+LCK,Rickenbacker International Airport,Columbus,OH,Ohio,39.813801,-82.927803,USA
+SCK,Stockton Metropolitan Airport,Stockton,CA,California,37.89419937,-121.237999,USA
+PGD,Punta Gorda Airport,Punta Gorda,FL,Florida,26.92020035,-81.9905014,USA
+MRY,Monterey Regional Airport (Monterey Peninsula Airport),Monterey,CA,California,36.58698,-121.84295,USA
+MSN,Dane County Regional Airport,Madison,WI,Wisconsin,43.13986,-89.33751,USA
+MSO,Missoula International Airport,Missoula,MT,Montana,46.91631,-114.09056,USA
+AZA,Phoenix-Mesa-Gateway Airport,Mesa,AZ,Arizona,33.30780029,-111.6549988,USA
+PVU,Provo Municipal Airport,Provo,UT,Utah,40.21920013,-111.7229996,USA
+MSP,Minneapolis-Saint Paul International Airport,Minneapolis,MN,Minnesota,44.88055,-93.21692,USA
+MSY,Louis Armstrong New Orleans International Airport,New Orleans,LA,Louisiana,29.99339,-90.25803,USA
+MTJ,Montrose Regional Airport,Montrose,CO,Colorado,38.50887,-107.89383,USA
+MVY,Martha's Vineyard Airport,Marthas Vineyard,MA,Massachusetts,41.39303,-70.61433,USA
+USA,Concord-Padgett Regional Airport,Concord,NC,North Carolina,35.387798,-80.709099,USA
+MYR,Myrtle Beach International Airport,Myrtle Beach,SC,South Carolina,33.67975,-78.92833,USA
+OAJ,Albert J. Ellis Airport,Jacksonville,NC,North Carolina,34.82916,-77.61214,USA
+OAK,Oakland International Airport,Oakland,CA,California,37.72129,-122.22072,USA
+OGG,Kahului Airport,Kahului,HI,Hawaii,20.89865,-156.43046,USA
+OKC,Will Rogers World Airport,Oklahoma City,OK,Oklahoma,35.39309,-97.60073,USA
+OMA,Eppley Airfield,Omaha,NE,Nebraska,41.30252,-95.89417,USA
+OME,Nome Airport,Nome,AK,Alaska,64.5122,-165.44525,USA
+ONT,Ontario International Airport,Ontario,CA,California,34.056,-117.60119,USA
+ORD,Chicago O'Hare International Airport,Chicago,IL,Illinois,41.9796,-87.90446,USA
+ORF,Norfolk International Airport,Norfolk,VA,Virginia,36.89461,-76.20122,USA
+ORH,Worcester Regional Airport,Worcester,MA,Massachusetts,42.26734,-71.87571,USA
+OTH,Southwest Oregon Regional Airport (North Bend Municipal),North Bend,OR,Oregon,43.41714,-124.24603,USA
+OTZ,Ralph Wien Memorial Airport,Kotzebue,AK,Alaska,66.88468,-162.59855,USA
+PAH,Barkley Regional Airport,Paducah,KY,Kentucky,37.06083,-88.77375,USA
+PBG,Plattsburgh International Airport,Plattsburgh,NY,New York,44.65090179,-73.4681015,USA
+PBI,Palm Beach International Airport,West Palm Beach,FL,Florida,26.68316,-80.09559,USA
+PDX,Portland International Airport,Portland,OR,Oregon,45.58872,-122.5975,USA
+PHF,Newport News/Williamsburg International Airport,Newport News,VA,Virginia,37.1319,-76.49299,USA
+PHL,Philadelphia International Airport,Philadelphia,PA,Pennsylvania,39.87195,-75.24114,USA
+PHX,Phoenix Sky Harbor International Airport,Phoenix,AZ,Arizona,33.43417,-112.00806,USA
+PIA,General Wayne A. Downing Peoria International Airport,Peoria,IL,Illinois,40.66424,-89.69331,USA
+PIB,Hattiesburg-Laurel Regional Airport,Hattiesburg-Laurel,MS,Mississippi,31.46715,-89.33706,USA
+PIH,Pocatello Regional Airport,Pocatello,ID,Idaho,42.91131,-112.59586,USA
+PIT,Pittsburgh International Airport,Pittsburgh,PA,Pennsylvania,40.49147,-80.23287,USA
+PLN,Pellston Regional Airport of Emmet County,Pellston,MI,Michigan,45.57093,-84.79672,USA
+HHH,Hilton Head Airport,Hilton Head,SC,South Carolina,32.22439957,-80.69750214,USA
+PNS,Pensacola International Airport (Pensacola Gulf Coast Regional Airport),Pensacola,FL,Florida,30.47331,-87.18744,USA
+PPG,Pago Pago International Airport (Tafuna Airport),Pago Pago,AS,American Samoa,14.33102,-170.71053,USA
+PSC,Tri-Cities Airport,Pasco,WA,Washington,46.26468,-119.11903,USA
+PSE,Mercedita Airport,Ponce,PR,Puerto Rico,18.0083,-66.56301,Puerto Rico
+PSG,Petersburg James A. Johnson Airport,Petersburg,AK,Alaska,56.80165,-132.94528,USA
+PSP,Palm Springs International Airport,Palm Springs,CA,California,33.82922,-116.50625,USA
+PUB,Pueblo Memorial Airport,Pueblo,CO,Colorado,38.28909,-104.49657,USA
+PVD,Theodore Francis Green State Airport,Providence,RI,Rhode Island,41.724,-71.42822,USA
+PWM,Portland International Jetport,Portland,ME,Maine,43.64617,-70.30875,USA
+RAP,Rapid City Regional Airport,Rapid City,SD,South Dakota,44.04532,-103.05737,USA
+RDD,Redding Municipal Airport,Redding,CA,California,40.50898,-122.2934,USA
+RDM,Redmond Municipal Airport (Roberts Field),Redmond,OR,Oregon,44.25407,-121.14996,USA
+RDU,Raleigh-Durham International Airport,Raleigh,NC,North Carolina,35.87764,-78.78747,USA
+RHI,Rhinelander-Oneida County Airport,Rhinelander,WI,Wisconsin,45.63119,-89.46745,USA
+RIC,Richmond International Airport,Richmond,VA,Virginia,37.50517,-77.31967,USA
+RKS,Rock Springs-Sweetwater County Airport,Rock Springs,WY,Wyoming,41.59422,-109.06519,USA
+RNO,Reno/Tahoe International Airport,Reno,NV,Nevada,39.49858,-119.76806,USA
+ROA,Roanoke Regional Airport (Woodrum Field),Roanoke,VA,Virginia,37.32547,-79.97543,USA
+ROC,Greater Rochester International Airport,Rochester,NY,New York,43.11887,-77.67238,USA
+ROW,Roswell International Air Center,Roswell,NM,New Mexico,33.30156,-104.53056,USA
+RST,Rochester International Airport,Rochester,MN,Minnesota,43.90883,-92.49799,USA
+RSW,Southwest Florida International Airport,Ft. Myers,FL,Florida,26.53617,-81.75517,USA
+SAF,Santa Fe Municipal Airport,Santa Fe,NM,New Mexico,35.61678,-106.08814,USA
+SAN,San Diego International Airport (Lindbergh Field),San Diego,CA,California,32.73356,-117.18966,USA
+DRT,Del Rio International Airport,Del Rio,TX,Texas,29.37420082,-100.927002,USA
+SAT,San Antonio International Airport,San Antonio,TX,Texas,29.53369,-98.46978,USA
+SAV,Savannah/Hilton Head International Airport,Savannah,GA,Georgia,32.12758,-81.20214,USA
+SBA,Santa Barbara Municipal Airport (Santa Barbara Airport),Santa Barbara,CA,California,34.42621,-119.84037,USA
+SBN,South Bend International Airport (South Bend Regional),South Bend,IN,Indiana,41.70895,-86.31847,USA
+SBP,San Luis Obispo County Regional Airport (McChesney Field),San Luis Obispo,CA,California,35.23706,-120.64239,USA
+SCC,Deadhorse Airport (Prudhoe Bay Airport),Deadhorse,AK,Alaska,70.19476,-148.46516,USA
+SCE,University Park Airport,State College,PA,Pennsylvania,40.85121,-77.8463,USA
+SDF,Louisville International Airport (Standiford Field),Louisville,KY,Kentucky,38.17439,-85.736,USA
+SEA,Seattle-Tacoma International Airport,Seattle,WA,Washington,47.44898,-122.30931,USA
+SFO,San Francisco International Airport,San Francisco,CA,California,37.619,-122.37484,USA
+SGF,Springfield-Branson National Airport,Springfield,MO,Missouri,37.24433,-93.38686,USA
+SGU,St. George Regional Airport,St George,UT,Utah,37.09058,-113.59306,USA
+XWA,Williston Basin International Airport,Williston,ND,North Dakota,48.2597,-103.7506,USA
+SHV,Shreveport Regional Airport,Shreveport,LA,Louisiana,32.44663,-93.8256,USA
+SIT,Sitka Rocky Gutierrez Airport,Sitka,AK,Alaska,57.04714,-135.3616,USA
+SJC,Norman Y. Mineta San José International Airport,San Jose,CA,California,37.36186,-121.92901,USA
+SJT,San Angelo Regional Airport (Mathis Field),San Angelo,TX,Texas,31.35775,-100.49631,USA
+SJU,Luis Muñoz Marín International Airport,San Juan,PR,Puerto Rico,18.43942,-66.00183,Puerto Rico
+SLC,Salt Lake City International Airport,Salt Lake City,UT,Utah,40.78839,-111.97777,USA
+SMF,Sacramento International Airport,Sacramento,CA,California,38.69542,-121.59077,USA
+SMX,Santa Maria Public Airport (Capt G. Allan Hancock Field),Santa Maria,CA,California,34.89925,-120.45758,USA
+SNA,John Wayne Airport (Orange County Airport),Santa Ana,CA,California,33.67566,-117.86822,USA
+SPI,Abraham Lincoln Capital Airport,Springfield,IL,Illinois,39.84395,-89.67762,USA
+SPS,Wichita Falls Municipal Airport/Sheppard AFB,Wichita Falls,TX,Texas,33.9888,-98.49189,USA
+SRQ,Sarasota-Bradenton International Airport,Sarasota,FL,Florida,27.39533,-82.55411,USA
+STC,St. Cloud Regional Airport,St Cloud,MN,Minnesota,45.54532,-94.05834,USA
+STL,St. Louis International Airport at Lambert Field,St Louis,MO,Missouri,38.74769,-90.35999,USA
+STT,Cyril E. King Airport,Charlotte Amalie,VI,Virgin Islands,18.33731,-64.97336,Virgin Islands
+SWO,Stillwater Regional Airport,Stillwater,OK,Oklahoma,36.16120148,-97.08570099,USA
+STX,Henry E. Rohlsen Airport,Christiansted,VI,Virgin Islands,17.70189,-64.79856,Virgin Islands
+SUN,Friedman Memorial Airport,Hailey,ID,Idaho,43.50484,-114.29659,USA
+SUX,Sioux Gateway Airport,Sioux City,IA,Iowa,42.4026,-96.38437,USA
+SWF,Stewart International Airport,Newburgh,NY,New York,41.50409,-74.10484,USA
+SYR,Syracuse Hancock International Airport,Syracuse,NY,New York,43.11119,-76.10631,USA
+TLH,Tallahassee International Airport,Tallahassee,FL,Florida,30.39653,-84.35033,USA
+TOL,Toledo Express Airport,Toledo,OH,Ohio,41.58681,-83.80783,USA
+TPA,Tampa International Airport,Tampa,FL,Florida,27.97547,-82.53325,USA
+TRI,Tri-Cities Regional Airport,Bristol,TN,Tennessee,36.47521,-82.40742,USA
+TTN,Trenton Mercer Airport,Trenton,NJ,New Jersey,40.27669,-74.81347,USA
+TUL,Tulsa International Airport,Tulsa,OK,Oklahoma,36.19837,-95.88824,USA
+DEC,Decatur Airport,Decatur,IL,Illinois,39.83984476,-88.87678125,USA
+TUS,Tucson International Airport,Tucson,AZ,Arizona,32.11608,-110.94103,USA
+TVC,Cherry Capital Airport,Traverse City,MI,Michigan,44.74144,-85.58224,USA
+TWF,Magic Valley Regional Airport (Joslin Field),Twin Falls,ID,Idaho,42.4818,-114.48774,USA
+CYS,Cheyenne Regional Airport,Cheyenne,WY,Wyoming,41.15356024,-104.8106364,USA
+LBF,North Platte Regional Airport (Lee Bird Field),North Platte,NE,Nebraska,41.12620163,-100.6839981,USA
+TXK,Texarkana Regional Airport (Webb Field),Texarkana,AR,Arkansas,33.45371,-93.99102,USA
+TYR,Tyler Pounds Regional Airport,Tyler,TX,Texas,32.35414,-95.40239,USA
+TYS,McGhee Tyson Airport,Knoxville,TN,Tennessee,35.81249,-83.99286,USA
+UST,Northeast Florida Regional Airport (St. Augustine Airport),St. Augustine,FL,Florida,29.95502211,-81.34282723,USA
+VEL,Valdez Airport,Vernal,UT,Utah,40.4409,-109.50992,USA
+FOD,Fort Dodge Regional Airport,Fort Dodge,IA,Iowa,42.55279392,-94.18296184,USA
+MCW,Mason City Municipal Airport,Mason City,IA,Iowa,43.15780663,-93.33399414,USA
+VCT,Victoria Regional Airport,Victoria,TX,Texas,28.85066707,-96.92058467,USA
+SHR,Shreveport Regional Airport,Shreveport,LA,Louisiana,32.44660187,-93.82559967,USA
+VLD,Valdosta Regional Airport,Valdosta,GA,Georgia,30.7825,-83.27672,USA
+VPS,Destin-Fort Walton Beach Airport/Eglin AFB,Valparaiso,FL,Florida,30.48325,-86.5254,USA
+WRG,Wrangell Airport,Wrangell,AK,Alaska,56.48433,-132.36982,USA
+SLN,Salina Regional Airport,Salina,KS,Kansas,38.79100037,-97.65219879,USA
+WYS,Westerly State Airport,West Yellowstone,MT,Montana,44.6884,-111.11764,USA
+XNA,Northwest Arkansas Regional Airport,Fayetteville/Springdale/Rogers,AR,Arkansas,36.28187,-94.30681,USA
+YAK,Yakutat Airport,Yakutat,AK,Alaska,59.50336,-139.66023,USA
+YUM,Yuma International Airport,Yuma,AZ,Arizona,32.65658,-114.60597,USA
+DDC,Dodge City Regional Airport,Dodge City,KS,Kansas,37.76411551,-99.96557901,USA
+LBL,Liberal Airport,Liberal,KS,Kansas,37.04547774,-100.9621766,USA
+RIW,Central Wyoming Regional Airport,Riverton,WY,Wyoming,43.06420136,-108.4599991,USA
+BFF,Western Nebraska Regional Airport (William B. Heilig Field),Scottsbluff,NE,Nebraska,41.87400055,-103.5960007,USA
+JST,John Murtha Johnstown-Cambria County Airport,Johnstown,PA,Pennsylvania,40.32073826,-78.8329251,USA
+PRC,Prescott Municipal Airport (Ernest A. Love Field),Prescott,AZ,Arizona,34.65449905,-112.4199982,USA
+BIH,Eastern Sierra Regional Airport,Bishop,CA,California,37.37310028,-118.3639984,USA
+SPN,Saipan International Airport (Francisco C. Ada),"Obyan, Saipan Island",MP,Northern Mariana Islands,15.1197,145.7283,Northern Mariana Islands
+OWB,Owensboro–Daviess County Regional Airport,Owensboro,KY,Kentucky,37.74010086,-87.16680145,USA
+PGV,Pitt–Greenville Airport,Greenville,NC,North Carolina,35.6352005,-77.38529968,USA
+ALW,Walla Walla Regional Airport,Walla Walla,WA,Washington,46.09489822,-118.288002,USA
